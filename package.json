@@ -1,0 +1,9 @@
+{
+ "name":"little-fish-cloud-pages",
+ "private":true,
+ "version":"1.0.0",
+ "type":"module",
+ "scripts":{"build":"node scripts/check.mjs","check":"node scripts/check.mjs","test":"node --test tests/api.test.mjs","dev":"wrangler pages dev public --d1 DB","db:local":"wrangler d1 execute little-fish --local --file migrations/0001_initial.sql","deploy":"wrangler pages deploy public"},
+ "devDependencies":{"wrangler":"4.92.0","miniflare":"4.20260515.0"},
+ "engines":{"node":">=22"}
+}
